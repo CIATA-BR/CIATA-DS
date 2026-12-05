@@ -56,6 +56,10 @@ A referência canônica de identidade continua sendo `imagens/institucional/Nexo
 - Uso recomendado: contexto institucional sem estado emocional específico
 - Descrição curta sugerida: Nexo em pé, de frente, com expressão amigável e postura neutra.
 
+## Poses para a Biblioteca CIATA
+
+As poses v1 usadas na Biblioteca estão em [catalogo-nexo-biblioteca-v1.md](catalogo-nexo-biblioteca-v1.md), como `rascunho` até a aprovação.
+
 ## Regra de entrada
 
 Todo novo asset do Nexo deve ter uma entrada neste catálogo ou em futura representação estruturada derivada dele antes de ser considerado pronto para uso.
