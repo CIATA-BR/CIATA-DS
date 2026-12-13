@@ -60,6 +60,10 @@ A referência canônica de identidade continua sendo `imagens/institucional/Nexo
 
 As poses v1 usadas na Biblioteca estão em [catalogo-nexo-biblioteca-v1.md](catalogo-nexo-biblioteca-v1.md), como `rascunho` até a aprovação.
 
+## Poses para o Falador
+
+As [seis poses do Falador](catalogo-nexo-falador-v1.md) estão em `rascunho` até a aprovação visual.
+
 ## Regra de entrada
 
 Todo novo asset do Nexo deve ter uma entrada neste catálogo ou em futura representação estruturada derivada dele antes de ser considerado pronto para uso.
